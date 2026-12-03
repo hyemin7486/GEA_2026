@@ -259,6 +259,7 @@ GameObject:
   - component: {fileID: 424064623}
   - component: {fileID: 424064625}
   - component: {fileID: 424064624}
+  - component: {fileID: 424064636}
   - component: {fileID: 424064626}
   - component: {fileID: 424064631}
   - component: {fileID: 424064630}
@@ -267,6 +268,10 @@ GameObject:
   - component: {fileID: 424064627}
   - component: {fileID: 424064633}
   - component: {fileID: 424064632}
+  - component: {fileID: 424064635}
+  - component: {fileID: 424064634}
+  - component: {fileID: 424064637}
+  - component: {fileID: 424064638}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -456,6 +461,74 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7476e74ea974dc4a936a006e33cbfef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FunctionPractice
+--- !u!114 &424064634
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424064620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bdfd808b32514f43a3c455d7087895d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InheritPractice
+--- !u!114 &424064635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424064620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9360c44ad31f64a45992757eb12306ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Battle
+  heroHp: 100
+  heroAttack: 30
+  heroDefense: 10
+  monsterHp: 80
+  monsterAttack: 25
+  monsterDefense: 5
+--- !u!114 &424064636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424064620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05136ff91b063834a976baaec1567dd2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lesson10
+--- !u!114 &424064637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424064620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1122482c82bd379428e9ce883edf96a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnTimer
+  interval: 2
+--- !u!114 &424064638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 424064620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d666eb32a11ac84c9669285317dc53d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaveTimer
+  waveTime: 2
 --- !u!1 &961739749
 GameObject:
   m_ObjectHideFlags: 0
